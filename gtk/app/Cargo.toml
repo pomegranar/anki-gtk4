@@ -12,7 +12,7 @@ path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"
-adw = { package = "libadwaita", version = "0.6", features = ["v1_6"] }
+adw = { package = "libadwaita", version = "0.8", features = ["v1_6"] }
 gettext-rs = { version = "0.7", features = ["gettext-system"] }
 gio = { package = "gio", version = "0.20" }
 glib = { package = "glib", version = "0.20" }
