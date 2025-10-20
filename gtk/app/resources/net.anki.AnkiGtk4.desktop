@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Anki GTK4
+Comment=Study efficiently with spaced repetition
+Exec=anki-gtk4
+Icon=net.anki.AnkiGtk4
+Type=Application
+Categories=Education;Utility;
+StartupNotify=true
+Keywords=flashcards;study;anki;
